@@ -8,7 +8,7 @@ Just Like This :
 
 # 2.How to use ColorfulRatioBar
 
-+    <me.zhouzhuo.colorfulratiobar.ColorfulRatioBar
+    <me.zhouzhuo.colorfulratiobar.ColorfulRatioBar
         android:layout_width="match_parent"
         android:layout_height="8dp"
         android:layout_marginTop="30dp"
@@ -20,4 +20,4 @@ Just Like This :
         Zz:ratioTwo="2"
         Zz:ratioThree="3"
         Zz:degree="8dp"
-        />+
+        />
